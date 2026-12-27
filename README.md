@@ -2,10 +2,10 @@
 Research on computational holographics
 
 If we define:
-- E as the encoding function
-- D as the decoding function
+- E as the encoding function, 3D -> 2D
+- D as the decoding function, 2D -> 3D
 - F as volumetric physics
-- G as surface physics
+- G as surface physics, automata transition rules
 
 Then we want:
 - D(G(E(x))) = F(x)
